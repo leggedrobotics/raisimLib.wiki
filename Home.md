@@ -1,10 +1,12 @@
 # RaiSim Wiki
 
+All information here can be found in the manual as well. Please check the manual regularly since it is the only document that is meant to be a complete description of RaiSim.
+
 ## Q & A
 
 **1. How to get contact force?**
 
-RaiSim uses a velocity-based simulation scheme and there it only provides contact impulses. Users should divide it by the time step in order to get the average force applied over the time step. In addition, the impulse is defined in the contact frame. 
+RaiSim uses a velocity-based simulation scheme and there it only provides contact impulses. Users should divide it by the time step in order to get the average force applied over the time step. In addition, the impulse is defined in the contact frame. A description of the contact frame can be found in the manual.
 
 Here is an example (using ANYmal model)
 
