@@ -28,3 +28,6 @@ Here is an example (using ANYmal model)
       }
     }
 ```
+
+**2. I get zero mass matrix or zero nonlinear term in an ArticulatedSystem**
+Please call integrate1() before accessing kinematic/dynamic properties.
