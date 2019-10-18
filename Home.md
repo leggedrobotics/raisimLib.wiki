@@ -37,3 +37,6 @@ Please call integrate1() before accessing kinematic/dynamic properties.
 
 If multiple bodies are combined with fixed joints, only the topmost parent remains and the inertial properties of the other bodies are combined with the parent. If you want to get a position & orientation of a body, use Frames, which are attached to every joint. Bodies do not have a coordinate of their own. They just inherit one from their joint.
 
+**4. How can I set different material for each collision bodies**
+[Manual](https://slides.com/jeminhwangbo/raisim-manual#/8/3)
+
