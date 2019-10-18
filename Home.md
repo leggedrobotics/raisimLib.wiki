@@ -32,3 +32,8 @@ Here is an example (using ANYmal model)
 **2. I get zero mass matrix or zero nonlinear term in an ArticulatedSystem**
 
 Please call integrate1() before accessing kinematic/dynamic properties.
+
+**3. I get an error "unknown body id" even if the body is defined**
+
+If multiple bodies are combined with fixed joints, only the topmost parent remains and the inertial properties of the other bodies are combined with the parent. If you want to get a position & orientation of a body, use Frames, which are attached to every joint. Bodies do not have a coordinate of their own. They just inherit one from their joint.
+
