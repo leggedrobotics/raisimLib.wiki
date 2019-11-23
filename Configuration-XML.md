@@ -60,6 +60,15 @@ In XML, it is as follows:
 
 An Object elements define RaiSim objects under ```raisim/world/objects```.
 
+The following example creates an sphere RaiSim object named "ball" with 0.5 m radius and 1 kg mass. The position of the "ball" is set to (-1, -1, 5) and the rotation is set to identity i.e. (1, 0, 0, 0).
+
+```xml
+<sphere name="ball" radius="0.5" mass="1">
+    <pos x="-1" y="-1" z="5"/>
+    <quat w="1" x="0" y="0" z="0"/>
+</sphere>
+```
+
 ### Common attributes
 - **name**: Name of the object.
 - **mass**: Mass of the object
@@ -84,15 +93,6 @@ The followings are supported object element names and corresponding attributions
 - capsule: Capsule object
     - **radius**
     - **height**
-
-### XML example
-
-```xml
-<sphere name="ball" radius="0.5" mass="1" material="default" collisionGroup="1" collisionMask="-1">
-    <pos x="-1" y="-1" z="5"/>
-    <quat w="1" x="0" y="0" z="0"/>
-</sphere>
-```
 
 
 ## Visual 
