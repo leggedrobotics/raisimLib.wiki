@@ -60,7 +60,7 @@ In XML, it is as follows:
 
 An Object elements define RaiSim objects under ```raisim/world/objects```.
 
-The following example creates an sphere RaiSim object named "ball" with 0.5 m radius and 1 kg mass. The position of the "ball" is set to (-1, -1, 5) and the rotation is set to identity i.e. (1, 0, 0, 0).
+The following example creates an sphere RaiSim object named "ball" with 0.5 m radius and 1 kg mass. The position of the "ball" is set to (-1, -1, 5) and the quaternion is set to (1, 0, 0, 0) i.e. identity.
 
 ```xml
 <sphere name="ball" radius="0.5" mass="1">
