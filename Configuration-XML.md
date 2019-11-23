@@ -42,15 +42,20 @@ In XML, it is as follows:
 
 ## Parameters
 
-- gravity
-    - x
-    - y 
-    - z
-- erp
-    - erp
-    - erp2
+- gravity: Gravitational acceleration 
+    - x: X-axis component of gravity (m/s<sup>2</sup>)
+    - y: Y-axis component of gravity (m/s<sup>2</sup>)
+    - z: Z-axis component of gravity (m/s<sup>2</sup>)
+    ```xml
+    <gravity x="0" y="0" z="-9.81"/>
+    ```
+- erp: Error reduction parameter
+    - erp: Position-level erp 
+    - erp2: Velocity-level erp
 
 ## Objects
+
+- 
 
 ## Visuals 
 
