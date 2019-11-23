@@ -60,13 +60,21 @@ In XML, it is as follows:
 
 An Object elements define RaiSim objects under ```raisim/world/objects```.
 
-The following example creates an sphere RaiSim object named "ball" with 0.5 m radius and 1 kg mass. The position of the "ball" is set to (-1, -1, 5) and the quaternion is set to (1, 0, 0, 0) i.e. identity.
+The following xml example creates an sphere RaiSim object named "ball" with 0.5 m radius and 1 kg mass. The position of the "ball" is set to (-1, -1, 5) and the quaternion is set to (1, 0, 0, 0) i.e. identity.
 
 ```xml
-<sphere name="ball" radius="0.5" mass="1">
-    <pos x="-1" y="-1" z="5"/>
-    <quat w="1" x="0" y="0" z="0"/>
-</sphere>
+<raisim>
+    ...
+    <world>
+        <objects>
+            <sphere name="ball" radius="0.5" mass="1">
+                <pos x="-1" y="-1" z="5"/>
+                <quat w="1" x="0" y="0" z="0"/>
+            </sphere>
+        </objects>
+    </world>
+    ...
+</raisim>
 ```
 
 ### Common attributes
