@@ -43,16 +43,18 @@ In XML, it is as follows:
 ## Parameter
 
 - gravity: Gravitational acceleration 
-    - x: X-axis component of gravity (m/s<sup>2</sup>)
-    - y: Y-axis component of gravity (m/s<sup>2</sup>)
-    - z: Z-axis component of gravity (m/s<sup>2</sup>)
+    - x (float): X-axis component of gravity (m/s<sup>2</sup>)
+    - y (float): Y-axis component of gravity (m/s<sup>2</sup>)
+    - z (float): Z-axis component of gravity (m/s<sup>2</sup>)
     ```xml
     <gravity x="0" y="0" z="-9.81"/>
     ```
 - erp: Error reduction parameter
-    - erp: Position-level erp 
-    - erp2: Velocity-level erp
-
+    - erp (float): Position-level erp 
+    - erp2 (float): Velocity-level erp
+    ```xml
+    <erp erp="0.1" erp2="0.1"/>
+    ```
 ## Object
 
 - 
