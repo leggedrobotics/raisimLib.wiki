@@ -78,37 +78,76 @@ The following xml example creates an sphere RaiSim object named "ball" with 0.5 
 ```
 
 ### Common attributes
-- **name**: Name of the object.
-- **mass**: Mass of the object
-- *collisionGroup*: Collision Group of the object.
-- *collisionMask*: Collision Mask of the object.
+- **name** (string): Name of the object.
+- **mass** (float): Mass of the object
+- *collisionGroup* (int): Collision Group of the object.
+- *collisionMask* (int): Collision Mask of the object.
 
-### Element name and individual attributes
+### Common children elements
+- *pos*: see [this](#other-elements)
+- *quat*: see [this](#other-elements)
+
+### Element names and individual attributes
 
 The followings are supported object element names and corresponding attributions:
 
 - ground: Infinite ground 2D plane 
 - heightmap: Terrain heightmap
+    - option1: From PNG file
+        - **centerX**
+        - **centerY**
+        - **xSize**
+        - **ySize**
+        - **heightScale**
+        - **heightOffset**
+    - option2: Randomly sampled
+        - **centerX**
+        - **centerY**
+        - *xSize*: (default: 10.0)
+        - *ySize*: (default: 10.0)
+        - *heightScale*: 
+        - *xSamples*:
+        - *ySamples*:
+        - *fractalOctaves*:
+        - *fractalLacunarity*:
+        - *fractalGain*:
 - sphere: Sphere object
-    - **radius**
+    - **radius** (float): Radius of the sphere (m)
 - box: Box object
-    - **xLength**: Length of the box in x-axis (m)
-    - **yLength**: Length of the box in y-axis (m)
-    - **zLength**: Length of the box in z-axis (m)
+    - **xLength** (float): Length of the box in x-axis (m)
+    - **yLength** (float): Length of the box in y-axis (m)
+    - **zLength** (float): Length of the box in z-axis (m)
 - cylinder: Cylinder object
-    - **radius**
-    - **height**
+    - **radius** (float): Radius of the cylinder (m)
+    - **height** (float): Height of the cylinder (m)
 - capsule: Capsule object
-    - **radius**
-    - **height**
-
+    - **radius** (float): Radius of the capsule (m)
+    - **height** (float): Height of the capsule (including caps) (m)
 
 ## Visual 
+
+
+
+## Other elements
+
+The following elements are commonly used.
+
+- *pos*: Position of the object/visual in world frame
+    - **x**
+    - **y**
+    - **z**
+- *quat*: Quaternion of the object/visual w.r.t world frame
+    - **w**
+    - **x**
+    - **y**
+    - **z**
+
 
 
 # Examples 
 
 ## Heightmap
+
 ```xml
 <raisim>
     <world>
