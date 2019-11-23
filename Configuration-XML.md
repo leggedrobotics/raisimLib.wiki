@@ -7,9 +7,9 @@ Note that **bolds** are **required** while *italics* are *optional*:
     - *objectClass*: Class for objects. can instantiate 
     - *visualClass*: Class for visuals. can instantiate 
     - **world**: RaiSim World model  
-        - *[params](#parameters)*: Simulation parameters
-        - **[objects](#objects)**: List of RaiSim object. These objects are governed by RaiSim physics.
-    - *[visuals](#visuals)*: List of "visual" objects that are objects for visualization-only purposes. These objects are not governed by RaiSim physics.
+        - *[params](#parameter)*: Simulation parameters
+        - **[objects](#object)**: List of RaiSim object. These objects are governed by RaiSim physics.
+    - *[visuals](#visual)*: List of "visual" objects that are objects for visualization-only purposes. These objects are not governed by RaiSim physics.
 
 In XML, it is as follows:
 
@@ -17,30 +17,30 @@ In XML, it is as follows:
 <raisim>
     <!-- CLASS SPECIFICATION -->    
     <objectClass>
-        <!-- ... -->
+        <!-- Object Classes: see Object Class section -->
     </objectClass>
     <visualClass>
-        <!-- ... -->
+        <!-- Visual Classes: see Visual Class section -->
     </visualClass>
 
     <!-- SIMULATION SPECIFICATION -->
     <world>
         <params>
-            <!-- ... -->
+            <!-- Parameter: see Parameter section -->
         </params>
         <objects>
-            <!-- ... -->
+            <!-- Objects: see Object section -->
         </objects>
     </world>
 
     <!--VISUALS SPECIFICATION -->
     <visuals>
-        <!-- ... -->
+        <!-- Visuals -->
     </visuals>
 </raisim>
 ```
 
-## Parameters
+## Parameter
 
 - gravity: Gravitational acceleration 
     - x: X-axis component of gravity (m/s<sup>2</sup>)
@@ -53,11 +53,11 @@ In XML, it is as follows:
     - erp: Position-level erp 
     - erp2: Velocity-level erp
 
-## Objects
+## Object
 
 - 
 
-## Visuals 
+## Visual 
 
 
 # Examples 
