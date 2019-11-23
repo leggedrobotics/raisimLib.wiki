@@ -3,15 +3,15 @@ You can create World from configuration XML.
 # XML Schema
 
 Note that **bolds** are **required** while *italics* are *optional*:
-- **raisim**: World model 
+- **raisim**
     - *objectClass*: Class for objects. can instantiate 
     - *visualClass*: Class for visuals. can instantiate 
-    - **world**: 
-        - *params*
+    - **world**: RaiSim World model  
+        - *params*: Simulation parameters
         - **objects**: List of RaiSim object. These objects are governed by RaiSim physics.
     - *visuals*: List of "visual" objects that are objects for visualization-only purposes. These objects are not governed by RaiSim physics.
 
-In XML, it should be as follows:
+In XML, it is as follows:
 
 ```xml 
 <raisim>
