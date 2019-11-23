@@ -60,22 +60,13 @@ In XML, it is as follows:
 
 An Object elements define RaiSim objects under ```raisim/world/objects```.
 
-Every object elements requires the following attributes 
-- **name**
-- **mass**
+### Common attributes
+- **name**: Name of the object.
+- **mass**: Mass of the object
+- *collisionGroup*: Collision Group of the object.
+- *collisionMask*: Collision Mask of the object.
 
-While the following attributes are optional
-- *collisionGroup*
-- *collisionMask*
-
-For an example,
-
-```xml
-<sphere name="ball" radius="0.5" mass="1" material="default" collisionGroup="1" collisionMask="-1">
-    <pos x="-1" y="-1" z="5"/>
-    <quat w="1" x="0" y="0" z="0"/>
-</sphere>
-```
+### Element name and individual attributes
 
 The followings are supported object element names and corresponding attributions:
 
@@ -93,6 +84,16 @@ The followings are supported object element names and corresponding attributions
 - capsule: Capsule object
     - **radius**
     - **height**
+
+### XML example
+
+```xml
+<sphere name="ball" radius="0.5" mass="1" material="default" collisionGroup="1" collisionMask="-1">
+    <pos x="-1" y="-1" z="5"/>
+    <quat w="1" x="0" y="0" z="0"/>
+</sphere>
+```
+
 
 ## Visual 
 
