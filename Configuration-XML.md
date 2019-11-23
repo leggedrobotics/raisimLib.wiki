@@ -2,8 +2,7 @@ You can create World from configuration XML.
 
 # XML Schema
 
-Note that **bolds** are required while *italics* are optional
-
+Note that **bolds** are **required** while *italics* are *optional*:
 - **raisim**: World model 
     - *objectClass*: Class for objects. can instantiate 
     - *visualClass*: Class for visuals. can instantiate 
