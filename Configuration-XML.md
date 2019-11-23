@@ -2,6 +2,18 @@ You can create World from configuration XML.
 
 # XML Schema
 
+- **raisim**: world model 
+    - objectClass: class for objects. can instantiate 
+    - visualClass: class for visuals. can instantiate 
+    - **world**: 
+        - params
+        - **objects**
+    - visuals
+
+**bold** are required while others are optional
+
+In XML, it should be as follows:
+
 ```xml 
 <raisim>
     <!-- CLASS SPECIFICATION -->    
@@ -29,15 +41,8 @@ You can create World from configuration XML.
 </raisim>
 ```
 
-- **raisim**: world model 
-    - objectClass: class for objects. can instantiate 
-    - visualClass: class for visuals. can instantiate 
-    - **world**: 
-        - params
-        - **objects**
-    - visuals
 
-**bold** are required while others are optional
+
 
 ## Objects
 
