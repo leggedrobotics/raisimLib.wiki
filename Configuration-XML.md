@@ -55,9 +55,42 @@ In XML, it is as follows:
     ```xml
     <erp erp="0.1" erp2="0.1"/>
     ```
+
 ## Object
 
-- 
+Object tags are under ```raisim/world/objects``` node defining RaiSim objects.
+Every object requires the following attributes 
+- **name**
+- **mass**
+
+While the following attributes are optional
+- *collisionGroup*
+- *collisionMask*
+
+For an example,
+
+```xml
+<sphere name="ball" radius="0.5" mass="1" material="default" collisionGroup="1" collisionMask="-1">
+    <pos x="-1" y="-1" z="5"/>
+    <quat w="1" x="0" y="0" z="0"/>
+</sphere>
+```
+
+The followings are supported object tags:
+
+- ground: Infinite ground 2D plane 
+- heightmap: Terrain heightmap
+- sphere: Sphere object
+- box: Box object
+    - **xLength**
+    - **yLength**
+    - **zLength**
+- cylinder: Cylinder object
+    - **radius**
+    - **height**
+- capsule: Capsule object
+    - **radius**
+    - **height**
 
 ## Visual 
 
