@@ -29,21 +29,15 @@ You can create World from configuration XML.
 </raisim>
 ```
 
-- raisim
-    - objectClass
-    - visualClass
-    - world
+- **raisim**: world model 
+    - objectClass: class for objects. can instantiate 
+    - visualClass: class for visuals. can instantiate 
+    - **world**: 
         - params
-        - objects
-            - ground
-            - heightmap
-            - sphere
-            - box
-            - cylinder
-            - capsule
-            - as
-            - instance
+        - **objects**
     - visuals
+
+**bold** are required while others are optional
 
 ## Objects
 
