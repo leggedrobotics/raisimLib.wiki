@@ -1,7 +1,37 @@
 You can create World from configuration XML. 
 
+# Structure of XML 
+
+```xml 
+<raisim>
+    <!-- CLASS SPECIFICATION -->    
+    <objectClass>
+        <!-- ... -->
+    </objectClass>
+    <visualClass>
+        <!-- ... -->
+    </visualClass>
+
+    <!-- SIMULATION SPECIFICATION -->
+    <world>
+        <params>
+            <!-- ... -->
+        </params>
+        <objects>
+            <!-- ... -->
+        </objects>
+    </world>
+
+    <!--VISUALS SPECIFICATION -->
+    <visuals>
+        <!-- ... -->
+    </visuals>
+</raisim>
+```
+
 # Examples 
 
+## Heightmap
 ```xml
 <raisim>
     <world>
