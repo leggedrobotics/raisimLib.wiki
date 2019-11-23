@@ -58,8 +58,9 @@ In XML, it is as follows:
 
 ## Object
 
-Object tags are under ```raisim/world/objects``` node defining RaiSim objects.
-Every object requires the following attributes 
+An Object elements define RaiSim objects under ```raisim/world/objects```.
+
+Every object elements requires the following attributes 
 - **name**
 - **mass**
 
@@ -76,15 +77,16 @@ For an example,
 </sphere>
 ```
 
-The followings are supported object tags:
+The followings are supported object element names and corresponding attributions:
 
 - ground: Infinite ground 2D plane 
 - heightmap: Terrain heightmap
 - sphere: Sphere object
+    - **radius**
 - box: Box object
-    - **xLength**
-    - **yLength**
-    - **zLength**
+    - **xLength**: Length of the box in x-axis (m)
+    - **yLength**: Length of the box in y-axis (m)
+    - **zLength**: Length of the box in z-axis (m)
 - cylinder: Cylinder object
     - **radius**
     - **height**
