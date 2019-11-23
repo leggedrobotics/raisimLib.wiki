@@ -42,11 +42,11 @@ In XML, it is as follows:
 
 ## Parameters
 
-- <gravity>
+- gravity
     - x
     - y 
     - z
-- <erp>
+- erp
     - erp
     - erp2
 
