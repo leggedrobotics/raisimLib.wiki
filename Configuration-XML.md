@@ -1,6 +1,6 @@
 You can create World from configuration XML. 
 
-# Structure of XML 
+# XML Schema
 
 ```xml 
 <raisim>
@@ -28,6 +28,27 @@ You can create World from configuration XML.
     </visuals>
 </raisim>
 ```
+
+- raisim
+    - objectClass
+    - visualClass
+    - world
+        - params
+        - objects
+            - ground
+            - heightmap
+            - sphere
+            - box
+            - cylinder
+            - capsule
+            - as
+            - instance
+    - visuals
+
+## Objects
+
+## Visuals 
+
 
 # Examples 
 
