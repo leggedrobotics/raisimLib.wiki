@@ -7,7 +7,7 @@ Note that **bolds** are **required** while *italics* are *optional*:
     - *objectClass*: Class for objects. can instantiate 
     - *visualClass*: Class for visuals. can instantiate 
     - **world**: RaiSim World model  
-        - *params*: Simulation parameters
+        - *[params](#parameters)*: Simulation parameters
         - **objects**: List of RaiSim object. These objects are governed by RaiSim physics.
     - *visuals*: List of "visual" objects that are objects for visualization-only purposes. These objects are not governed by RaiSim physics.
 
