@@ -123,6 +123,15 @@ The followings are supported object element names and corresponding attributions
 - capsule: Capsule object
     - **radius** (float): Radius of the capsule (m)
     - **height** (float): Height of the capsule (including caps) (m)
+- mesh: Mesh object
+    - **fileName** (string): File path of the mesh file. 
+    - **inertia** (float list): Inertia matrix in (Ixx Iyy Izz Ixy Ixz Iyz)
+    - **com** (float list): Position of center of mass w.r.t body frame.
+    - *scale* (float): Scale of mesh.
+    ```xml
+    <mesh name="bunny" fileName="bunny.obj" inertia="1 1 1 0 0 0" com="0 0 0" mass="1" scale="10"/>
+    ```
+- as: Articulated system object
 
 ## Visual 
 
