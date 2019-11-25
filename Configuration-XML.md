@@ -60,7 +60,7 @@ In XML, it is as follows:
 
 An Object elements define RaiSim objects under ```raisim/world/objects```.
 
-The following xml example creates an sphere RaiSim object named "ball" with 0.5 m radius and 1 kg mass. The position of the "ball" is set to (-1, -1, 5) and the quaternion is set to (1, 0, 0, 0) i.e. identity.
+The following xml example creates a sphere RaiSim object named "ball" with 0.5 m radius and 1 kg mass. The position of the "ball" is set to (-1, -1, 5) and the quaternion is set to (1, 0, 0, 0) i.e. identity.
 
 ```xml
 <raisim>
@@ -105,12 +105,12 @@ The followings are supported object element names and corresponding attributions
         - **centerY**
         - *xSize*: (default: 10.0)
         - *ySize*: (default: 10.0)
-        - *heightScale*: 
-        - *xSamples*:
-        - *ySamples*:
-        - *fractalOctaves*:
-        - *fractalLacunarity*:
-        - *fractalGain*:
+        - *heightScale*: (default: 2.0)
+        - *xSamples* (int): (default: 100)
+        - *ySamples* (int): (default: 100)
+        - *fractalOctaves* (int): (default: 5)
+        - *fractalLacunarity* (float): (default: 2.0)
+        - *fractalGain* (float): (default: 0.5) 
 - sphere: Sphere object
     - **radius** (float): Radius of the sphere (m)
 - box: Box object
@@ -126,7 +126,46 @@ The followings are supported object element names and corresponding attributions
 
 ## Visual 
 
+An Visual elements define visual objects under ```raisim/visuals```. Visual objects are not governed by RaiSim physics and only for visualization purpose. Once you create visual objects, the objects are added to [RaiSimUnity](https://github.com/leggedrobotics/raisimUnity) scene.
 
+The following xml example creates a box visual object named "boxmarker" with dimension (1 m, 1 m, 1 m). The position of the "ball" is set to (-1, -1, 5) and the quaternion is set to (1, 0, 0, 0) i.e. identity.
+
+```xml
+<raisim>
+    ...
+    <visuals>
+        <box name="boxmarker" xLength="1" yLength="1"  zLength="1">
+            <pos x="-1" y="1" z="5"/>
+            <quat w="1" x="0" y="0" z="0"/>
+        </box>
+    </visuals>
+    ...
+</raisim>
+```
+
+### Common attributes
+- **name** (string): Name of the object.
+- *color* (float list): Color of the object. (default: 1.0 1.0 1.0 1.0)
+- *glow* (bool): Glow effect on RaiSimUnity. (default: true)
+
+### Common children elements
+- *pos*: see [this](#other-elements)
+- *quat*: see [this](#other-elements)
+
+### Element names and individual attributes
+
+- sphere: Sphere object
+    - **radius** (float): Radius of the sphere (m)
+- box: Box object
+    - **xLength** (float): Length of the box in x-axis (m)
+    - **yLength** (float): Length of the box in y-axis (m)
+    - **zLength** (float): Length of the box in z-axis (m)
+- cylinder: Cylinder object
+    - **radius** (float): Radius of the cylinder (m)
+    - **height** (float): Height of the cylinder (m)
+- capsule: Capsule object
+    - **radius** (float): Radius of the capsule (m)
+    - **height** (float): Height of the capsule (including caps) (m)
 
 ## Other elements
 
