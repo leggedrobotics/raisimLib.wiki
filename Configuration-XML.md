@@ -172,15 +172,14 @@ The following xml example creates a box visual object named "boxmarker" with dim
 The following elements are commonly used.
 
 - *pos*: Position of the object/visual in world frame
-    - **x**
-    - **y**
-    - **z**
+    - **x** (float): X-coordinate in world frame (m)
+    - **y** (float): Y-coordinate in world frame (m)
+    - **z** (float): Z-coordinate in world frame (m)
 - *quat*: Quaternion of the object/visual w.r.t world frame
-    - **w**
-    - **x**
-    - **y**
-    - **z**
-
+    - **w** (float)
+    - **x** (float)
+    - **y** (float)
+    - **z** (float)
 
 
 # Examples 
