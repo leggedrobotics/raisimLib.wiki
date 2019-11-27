@@ -17,19 +17,19 @@ In XML, it is as follows:
 <raisim>
     <!-- CLASS SPECIFICATION -->    
     <objectClass>
-        <!-- Object Classes: see Object Class section -->
+        <!-- Object classes: see "Object class" section -->
     </objectClass>
     <visualClass>
-        <!-- Visual Classes: see Visual Class section -->
+        <!-- Visual classes: see "Visual class" section -->
     </visualClass>
 
     <!-- SIMULATION SPECIFICATION -->
     <world>
         <params>
-            <!-- Parameter: see Parameter section -->
+            <!-- Parameter: see "Parameter" section -->
         </params>
         <objects>
-            <!-- Objects: see Object section -->
+            <!-- Objects: see "Object" section -->
         </objects>
     </world>
 
@@ -40,24 +40,33 @@ In XML, it is as follows:
 </raisim>
 ```
 
-## Object Class
+## Object class
 
-An Object Class can instantiate objects with identical specification. It is defined under ```raisim/objectClass```.
+An object class can instantiate RaiSim objects with identical specification. It is defined under ```raisim/objectClass```.
 See the following XML example. 
 
 ```xml
 <raisim>
     <objectClass>
-        <box className="smallBox" xLength="0.5" yLength="0.2" zLength="0.1" mass="1"/>
+        <box className="SmallBox" xLength="0.5" yLength="0.2" zLength="0.1" mass="1"/>
+        <box className="BigBox" xLength="1" yLength="0.4" zLength="0.2" mass="5"/>
     </objectClass>
     <world>
         <objects>
-            <instance name="smallBox1" class="smallBox">
+            <instance name="smallBox1" class="SmallBox">
                 <pos x="-2" y="-2" z="5"/>
                 <quat w="1" x="0" y="0" z="0"/>
             </instance>
-            <instance name="smallBox2" class="smallBox">
+            <instance name="smallBox2" class="SmallBox">
                 <pos x="-2" y="2" z="5"/>
+                <quat w="1" x="0" y="0" z="0"/>
+            </instance>
+            <instance name="bigBox1" class="BigBox">
+                <pos x="2" y="-2" z="5"/>
+                <quat w="1" x="0" y="0" z="0"/>
+            </instance>
+            <instance name="bigBox2" class="BigBox">
+                <pos x="2" y="2" z="5"/>
                 <quat w="1" x="0" y="0" z="0"/>
             </instance>
         </objects>
@@ -65,9 +74,18 @@ See the following XML example.
 </raisim>
 ```
 
-The Object class named "smallBox" defines box object with size (0.5, 0.2, 0.1) and mass 1kg.
-In ```raisim/world/objects```, two instances of "smallBox" class are defined. Thus RaiSim creates two identical box with (0.5, 0.2, 0.1) and mass 1kg in the world.
+The object class named "SmallBox" defines a box object with size (0.5 m, 0.2 m, 0.1 m) and mass 1kg while "BigBox" defines a box object with size (1 m, 0.4 m, 0.2 m) and mass 1kg while 
+In ```raisim/world/objects```, two instances of "SmallBox" class and another two instances of "BigBox" class are defined. Thus RaiSim creates two identical boxes with (0.5, 0.2, 0.1) and mass 1kg and two identical boxes with (1, 0.4, 0.2) and mass 5kg in the world.
 
+The attributes of an object class are identical with [attributes of an object](#element-names-and-individual-attributes), except object class has className attribute instead of name attribute.
+
+The attributes of an instance object are as follows.
+- **name**
+- **class**
+
+## Visual Class
+
+An Visual Class can instantiate visual objects with identical specification. It is defined under ```raisim/visualClass```.
 
 ## Parameter
 
