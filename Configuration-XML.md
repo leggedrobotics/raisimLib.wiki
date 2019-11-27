@@ -77,15 +77,29 @@ See the following XML example.
 The object class named "SmallBox" defines a box object with size (0.5 m, 0.2 m, 0.1 m) and mass 1kg while "BigBox" defines a box object with size (1 m, 0.4 m, 0.2 m) and mass 1kg while 
 In ```raisim/world/objects```, two instances of "SmallBox" class and another two instances of "BigBox" class are defined. Thus RaiSim creates two identical boxes with (0.5, 0.2, 0.1) and mass 1kg and two identical boxes with (1, 0.4, 0.2) and mass 5kg in the world.
 
-The attributes of an object class are identical with [attributes of an object](#element-names-and-individual-attributes), except object class has className attribute instead of name attribute.
+The attributes of an object class are identical with [attributes of an object](#element-names-and-individual-attributes), except object class has **className** attribute instead of "name" attribute.
 
-The attributes of an instance object are as follows.
+The attributes of an object instance are as follows:
 - **name**
 - **class**
 
+```xml
+<instance name="bigBox1" class="BigBox">
+```
+
 ## Visual Class
 
-An Visual Class can instantiate visual objects with identical specification. It is defined under ```raisim/visualClass```.
+A visual class can instantiate visual objects with identical specification. It is defined under ```raisim/visualClass```.
+
+The attributes of an visual class are identical with [attributes of a visual], except visual class has **className** attribute instead of "name" attribute.
+
+The attributes of an visual instance are as follows:
+- **name**
+- **class**
+
+```xml
+<instance name="sphereMarker1" class="SphereMarker">
+```
 
 ## Parameter
 
@@ -211,16 +225,16 @@ The following xml example creates a box visual object named "boxmarker" with dim
 
 ### Element names and individual attributes
 
-- sphere: Sphere object
+- sphere: Sphere visual
     - **radius** (float): Radius of the sphere (m)
-- box: Box object
+- box: Box visual
     - **xLength** (float): Length of the box in x-axis (m)
     - **yLength** (float): Length of the box in y-axis (m)
     - **zLength** (float): Length of the box in z-axis (m)
-- cylinder: Cylinder object
+- cylinder: Cylinder visual
     - **radius** (float): Radius of the cylinder (m)
     - **height** (float): Height of the cylinder (m)
-- capsule: Capsule object
+- capsule: Capsule visual
     - **radius** (float): Radius of the capsule (m)
     - **height** (float): Height of the capsule (including caps) (m)
 
