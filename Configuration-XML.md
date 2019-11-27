@@ -1,4 +1,4 @@
-You can create World from configuration XML. 
+You can create RaiSim world from configuration XML. 
 
 # XML Schema
 
@@ -39,6 +39,35 @@ In XML, it is as follows:
     </visuals>
 </raisim>
 ```
+
+## Object Class
+
+An Object Class can instantiate objects with identical specification. It is defined under ```raisim/objectClass```.
+See the following XML example. 
+
+```xml
+<raisim>
+    <objectClass>
+        <box className="smallBox" xLength="0.5" yLength="0.2" zLength="0.1" mass="1"/>
+    </objectClass>
+    <world>
+        <objects>
+            <instance name="smallBox1" class="smallBox">
+                <pos x="-2" y="-2" z="5"/>
+                <quat w="1" x="0" y="0" z="0"/>
+            </instance>
+            <instance name="smallBox2" class="smallBox">
+                <pos x="-2" y="2" z="5"/>
+                <quat w="1" x="0" y="0" z="0"/>
+            </instance>
+        </objects>
+    </world>
+</raisim>
+```
+
+The Object class named "smallBox" defines box object with size (0.5, 0.2, 0.1) and mass 1kg.
+In ```raisim/world/objects```, two instances of "smallBox" class are defined. Thus RaiSim creates two identical box with (0.5, 0.2, 0.1) and mass 1kg in the world.
+
 
 ## Parameter
 
@@ -132,6 +161,7 @@ The followings are supported object element names and corresponding attributions
     <mesh name="bunny" fileName="bunny.obj" inertia="1 1 1 0 0 0" com="0 0 0" mass="1" scale="10"/>
     ```
 - as: Articulated system object
+- instance: Instance of an Object Class. See [Object Class](#object-class) section.
 
 ## Visual 
 
