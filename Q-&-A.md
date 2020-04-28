@@ -38,3 +38,29 @@ If multiple bodies are combined with fixed joints, only the topmost parent remai
 
 [Manual](https://slides.com/jeminhwangbo/raisim-manual#/8/3)
 
+**5. How to get jacobians of a point**
+
+The Jacobian method ```getSparseJacobian``` takes position expressed in the world frame which is not useful for some use cases. If you want to pass the position expressed in the body frame, you have to compute the position in the world frame first. The following methods will be added in v1.0. I provide them as a reference.
+
+```
+/* This method only fills out non-zero elements. Make sure that the jaco is setZero() once in the initialization */
+  void getDenseFrameJacobian(size_t frameIdx, Eigen::MatrixXd &jaco) {
+    auto& frame = getFrameByIdx(frameIdx);
+    Vec<3> position_W;
+    getFramePosition(frameIdx, position_W);
+    getDenseJacobian(frame.parentId, position_W, jaco);
+  }
+
+  /* This method only fills out non-zero elements. Make sure that the jaco is setZero() once in the initialization */
+  void getDenseRotationalJacobian(size_t bodyIdx, Eigen::MatrixXd &jaco) {
+    DRSFATAL_IF(jaco.rows() != 3 || jaco.cols() != dof, "Jacobian should be in size of 3XDOF")
+    SparseJacobian sparseJaco;
+    sparseJaco.resize(dof);
+    getSparseRotationalJacobian(bodyIdx, sparseJaco);
+    for (size_t i = 0; i < sparseJaco.size; i++)
+      for (size_t j = 0; j < 3; j++)
+        jaco(j, sparseJaco.idx[i]) = sparseJaco[i * 3 + j];
+  }
+
+```
+
